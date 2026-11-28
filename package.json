@@ -1,0 +1,11 @@
+{
+  "name": "io.github.marekdaniluk.wyrflek",
+  "version": "0.1.0",
+  "displayName": "Wyrflek",
+  "description": "Editor tool that converts textured meshes into colored voxel models (mesh, palette texture, material, prefab) without using the physics engine.",
+  "unity": "6000.0",
+  "author": {
+    "name": "Marek Daniluk"
+  },
+  "keywords": ["wyrflek", "voxel", "voxelizer", "mesh", "editor"]
+}
